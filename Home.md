@@ -12,4 +12,13 @@ Remember uncheck the Frame Counter Checks so node can reconnect easily.
 ![01](https://github.com/lamegaton/Comm-and-Sensor---Speed-e/blob/master/Set%20up%20Node%20and%20Gateway/Image%20196.png?raw=true)
 
 # APPLICATION
-We use Cayenne
+We use Cayenne https://mydevices.com/cayenne/signin/
+After signing in, you can add a new node from TheThingsNetwork by selecting Add new.
+
+Then scroll down, select LoRa, and look for Cayenne LPP
+
+![02](https://github.com/lamegaton/Comm-and-Sensor---Speed-e/blob/master/Set%20up%20Node%20and%20Gateway/Image%20199.png?raw=true)
+
+Our DashBoard
+
+![03](https://github.com/lamegaton/Comm-and-Sensor---Speed-e/blob/master/Set%20up%20Node%20and%20Gateway/Image%20197.png?raw=true)
